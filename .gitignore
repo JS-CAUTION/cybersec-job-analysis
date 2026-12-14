@@ -1,0 +1,14 @@
+# Virtual environment & caches
+.venv/
+__pycache__/
+*.pyc
+.pip_cache/
+
+# Raw un-anonymized data
+data/raw/
+
+# Office temporary lock files & OS files
+~$*.docx
+*.tmp
+.DS_Store
+Thumbs.db

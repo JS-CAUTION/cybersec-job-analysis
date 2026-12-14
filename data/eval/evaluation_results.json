@@ -1,0 +1,123 @@
+{
+  "sample_size": 45,
+  "dimensions": {
+    "programming_languages": {
+      "qwen2.5_7b": {
+        "tp": 60,
+        "fp": 7,
+        "fn": 3,
+        "micro_precision": 0.8955,
+        "micro_recall": 0.9524,
+        "micro_f1": 0.9231,
+        "macro_precision": 0.9037,
+        "macro_recall": 0.8833,
+        "macro_f1": 0.8887
+      },
+      "regex_baseline": {
+        "tp": 53,
+        "fp": 3,
+        "fn": 10,
+        "micro_precision": 0.9464,
+        "micro_recall": 0.8413,
+        "micro_f1": 0.8908,
+        "macro_precision": 0.9444,
+        "macro_recall": 0.8593,
+        "macro_f1": 0.8869
+      }
+    },
+    "skills_and_tools": {
+      "qwen2.5_7b": {
+        "tp": 132,
+        "fp": 20,
+        "fn": 90,
+        "micro_precision": 0.8684,
+        "micro_recall": 0.5946,
+        "micro_f1": 0.7059,
+        "macro_precision": 0.8271,
+        "macro_recall": 0.598,
+        "macro_f1": 0.6736
+      },
+      "regex_baseline": {
+        "tp": 137,
+        "fp": 24,
+        "fn": 85,
+        "micro_precision": 0.8509,
+        "micro_recall": 0.6171,
+        "micro_f1": 0.7154,
+        "macro_precision": 0.8455,
+        "macro_recall": 0.6593,
+        "macro_f1": 0.7179
+      }
+    },
+    "certs_and_standards": {
+      "qwen2.5_7b": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 9,
+        "micro_precision": 1.0,
+        "micro_recall": 0.4,
+        "micro_f1": 0.5714,
+        "macro_precision": 0.8444,
+        "macro_recall": 0.8333,
+        "macro_f1": 0.837
+      },
+      "regex_baseline": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 10,
+        "micro_precision": 1.0,
+        "micro_recall": 0.3333,
+        "micro_f1": 0.5,
+        "macro_precision": 0.8667,
+        "macro_recall": 0.8389,
+        "macro_f1": 0.8459
+      }
+    },
+    "overall_entities": {
+      "qwen2.5_7b": {
+        "tp": 198,
+        "fp": 27,
+        "fn": 102,
+        "micro_precision": 0.88,
+        "micro_recall": 0.66,
+        "micro_f1": 0.7543,
+        "macro_precision": 0.8469,
+        "macro_recall": 0.6431,
+        "macro_f1": 0.7163
+      },
+      "regex_baseline": {
+        "tp": 195,
+        "fp": 27,
+        "fn": 105,
+        "micro_precision": 0.8784,
+        "micro_recall": 0.65,
+        "micro_f1": 0.7471,
+        "macro_precision": 0.8775,
+        "macro_recall": 0.6694,
+        "macro_f1": 0.7422
+      }
+    },
+    "ai_llm_classification": {
+      "qwen2.5_7b": {
+        "tp": 29,
+        "fp": 0,
+        "fn": 4,
+        "tn": 12,
+        "precision": 1.0,
+        "recall": 0.8788,
+        "f1": 0.9355,
+        "accuracy": 0.9111
+      },
+      "regex_baseline": {
+        "tp": 32,
+        "fp": 4,
+        "fn": 1,
+        "tn": 8,
+        "precision": 0.8889,
+        "recall": 0.9697,
+        "f1": 0.9275,
+        "accuracy": 0.8889
+      }
+    }
+  }
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "origin": "https://careers.tencent.com",
+    "robots_url": "https://careers.tencent.com/robots.txt",
+    "http_status": 200,
+    "parse_mode": "no_robots_or_spa_fallback",
+    "target_path": "/tencentcareer/api/post/Query",
+    "allowed": true,
+    "rate_limit_seconds": 0.45,
+    "checked_at": "2026-12-12T17:49:21"
+  },
+  {
+    "origin": "https://jobs.bytedance.com",
+    "robots_url": "https://jobs.bytedance.com/robots.txt",
+    "http_status": 200,
+    "parse_mode": "parsed_robots_txt",
+    "target_path": "/api/v1/search/job/posts",
+    "allowed": true,
+    "rate_limit_seconds": 0.45,
+    "checked_at": "2026-12-12T17:50:29"
+  },
+  {
+    "origin": "https://xiaomi.jobs.feishu.cn",
+    "robots_url": "https://xiaomi.jobs.feishu.cn/robots.txt",
+    "http_status": 404,
+    "parse_mode": "no_robots_or_spa_fallback",
+    "target_path": "/api/v1/search/job/posts",
+    "allowed": true,
+    "rate_limit_seconds": 0.45,
+    "checked_at": "2026-12-12T17:51:40"
+  },
+  {
+    "origin": "https://chaitin.jobs.feishu.cn",
+    "robots_url": "https://chaitin.jobs.feishu.cn/robots.txt",
+    "http_status": 404,
+    "parse_mode": "no_robots_or_spa_fallback",
+    "target_path": "/api/v1/search/job/posts",
+    "allowed": true,
+    "rate_limit_seconds": 0.45,
+    "checked_at": "2026-12-12T17:52:09"
+  },
+  {
+    "origin": "https://xiaohongshu.jobs.feishu.cn",
+    "robots_url": "https://xiaohongshu.jobs.feishu.cn/robots.txt",
+    "http_status": 404,
+    "parse_mode": "no_robots_or_spa_fallback",
+    "target_path": "/api/v1/search/job/posts",
+    "allowed": true,
+    "rate_limit_seconds": 0.45,
+    "checked_at": "2026-12-12T17:52:37"
+  },
+  {
+    "origin": "https://nio.jobs.feishu.cn",
+    "robots_url": "https://nio.jobs.feishu.cn/robots.txt",
+    "http_status": 404,
+    "parse_mode": "no_robots_or_spa_fallback",
+    "target_path": "/api/v1/search/job/posts",
+    "allowed": true,
+    "rate_limit_seconds": 0.45,
+    "checked_at": "2026-12-12T17:53:06"
+  },
+  {
+    "origin": "https://lixiang.jobs.feishu.cn",
+    "robots_url": "https://lixiang.jobs.feishu.cn/robots.txt",
+    "http_status": 404,
+    "parse_mode": "no_robots_or_spa_fallback",
+    "target_path": "/api/v1/search/job/posts",
+    "allowed": true,
+    "rate_limit_seconds": 0.45,
+    "checked_at": "2026-12-12T17:53:39"
+  },
+  {
+    "origin": "https://bilibili.jobs.feishu.cn",
+    "robots_url": "https://bilibili.jobs.feishu.cn/robots.txt",
+    "http_status": 404,
+    "parse_mode": "no_robots_or_spa_fallback",
+    "target_path": "/api/v1/search/job/posts",
+    "allowed": true,
+    "rate_limit_seconds": 0.45,
+    "checked_at": "2026-12-12T17:54:07"
+  },
+  {
+    "origin": "https://zhaopin.jd.com",
+    "robots_url": "https://zhaopin.jd.com/robots.txt",
+    "http_status": 200,
+    "parse_mode": "no_robots_or_spa_fallback",
+    "target_path": "/web/job/job_list",
+    "allowed": true,
+    "rate_limit_seconds": 0.45,
+    "checked_at": "2026-12-12T17:54:36"
+  }
+]

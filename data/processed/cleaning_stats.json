@@ -1,0 +1,12 @@
+{
+  "raw_total": 732,
+  "dropped_short_or_empty": 0,
+  "dropped_non_tech_noise": 458,
+  "dropped_duplicates": 31,
+  "final_clean_count": 243,
+  "source_distribution": {
+    "头部互联网与云厂商A": 36,
+    "头部互联网与AI企业B": 205,
+    "大型电商与云科技企业C": 2
+  }
+}

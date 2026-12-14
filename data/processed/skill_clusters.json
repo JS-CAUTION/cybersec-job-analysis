@@ -1,0 +1,1209 @@
+{
+  "total_jds": 243,
+  "llm_model": "qwen2.5:7b",
+  "embedding_model": "bge-m3:latest",
+  "avg_latency_ms": 5065.8,
+  "ai_llm_related_count": 157,
+  "ai_llm_related_ratio": 0.6461,
+  "role_category_distribution": {
+    "数据安全与业务风控": 81,
+    "AI与大模型安全": 74,
+    "云与基础设施安全": 31,
+    "应用与研发安全": 26,
+    "渗透测试与安全攻防": 14,
+    "网络工程与网络架构": 9,
+    "安全运营与威胁检测": 8
+  },
+  "top_overall_skills": {
+    "Python": 139,
+    "Go": 87,
+    "C/C++": 64,
+    "Java": 53,
+    "PyTorch/深度学习框架": 36,
+    "漏洞挖掘": 32,
+    "大模型安全": 31,
+    "SQL": 31,
+    "代码审计": 30,
+    "Kubernetes": 25,
+    "渗透测试": 24,
+    "机器学习": 24,
+    "AI Agent安全": 23,
+    "数据防泄露(DLP)": 22,
+    "逆向工程": 21,
+    "零信任架构": 21,
+    "Shell": 20,
+    "数据分析": 17,
+    "深度学习": 17,
+    "Linux": 16,
+    "数据安全": 16,
+    "Rust": 14,
+    "Hadoop/Spark大数据": 13,
+    "应急响应": 13,
+    "内容风控": 11,
+    "Hive": 11,
+    "数据共享": 10,
+    "威胁建模": 10,
+    "AI安全": 9,
+    "内容安全": 9,
+    "EDR": 9,
+    "异常检测": 9,
+    "Flink实时计算": 9,
+    "提示词注入防护": 8,
+    "Docker": 8
+  },
+  "top_programming_languages": {
+    "Python": 137,
+    "Go": 86,
+    "C/C++": 64,
+    "Java": 52,
+    "Shell": 19,
+    "SQL": 19,
+    "Rust": 14,
+    "PyTorch/深度学习框架": 13,
+    "NodeJS": 5,
+    "TypeScript": 4,
+    "Node.js": 4,
+    "JavaScript": 3,
+    "Docker": 2,
+    "Kubernetes": 2,
+    "Objective-C": 2
+  },
+  "top_tools_and_platforms": {
+    "PyTorch/深度学习框架": 23,
+    "Kubernetes": 19,
+    "Linux": 15,
+    "Hadoop/Spark大数据": 12,
+    "SQL": 12,
+    "Hive": 10,
+    "Flink实时计算": 9,
+    "EDR": 8,
+    "Nmap": 7,
+    "LangChain/Agent框架": 7,
+    "Wireshark": 7,
+    "BurpSuite": 6,
+    "Docker": 6,
+    "数据防泄露(DLP)": 6,
+    "WAF": 5,
+    "Kafka": 5,
+    "SIEM/SOC": 5,
+    "eBPF": 4,
+    "SQL/数据库": 4,
+    "Redis": 4,
+    "敏感数据识别": 4,
+    "数据加解密": 4,
+    "UEBA": 4,
+    "消息队列": 4,
+    "数据库": 4
+  },
+  "top_certs_and_standards": {
+    "CISSP": 5,
+    "CISP": 5,
+    "CTF": 4,
+    "CISA": 4,
+    "GDPR/隐私合规": 4,
+    "SRC": 3,
+    "ISO27001": 3,
+    "NIST CSF": 2,
+    "CVE": 2,
+    "SOC2": 2,
+    "CCPA": 2,
+    "ISO管理体系": 1,
+    "SOC审计": 1,
+    "可信云认证": 1,
+    "LLM风控": 1,
+    "Agent安全防护": 1,
+    "NIST SP800-53": 1,
+    "COSO": 1,
+    "Detection-as-Code": 1,
+    "Sigma规则库": 1
+  },
+  "top_ai_topics": {
+    "大模型红队评测": 102,
+    "Agent安全网关": 31,
+    "大模型安全": 10,
+    "内容风控大模型": 6,
+    "AI Agent安全": 3,
+    "大模型应用": 2,
+    "大模型后训练": 2,
+    "AI在数据安全领域的应用": 1,
+    "AI在安全场景应用": 1,
+    "模型供应链安全校验": 1,
+    "AI安全应用": 1,
+    "Agent 安全网关": 1,
+    "大模型、Agent 在策略生成、风险举证、样本标注上的落地可行性": 1,
+    "AIOps智能研判": 1,
+    "Prompt Injection防护": 1,
+    "Tool Abuse防护": 1,
+    "Agent Sandbox设计": 1,
+    "Memory Security设计": 1,
+    "MCP Security设计": 1,
+    "Agent安全防护": 1
+  },
+  "clustering": {
+    "best_k": 8,
+    "best_silhouette_cosine": 0.099,
+    "silhouette_by_k": {
+      "6": 0.0829,
+      "7": 0.0942,
+      "8": 0.099
+    },
+    "clusters": [
+      {
+        "cluster_id": 0,
+        "cluster_label": "簇1: Python / Go / C/C++",
+        "total_mentions": 636,
+        "member_count": 38,
+        "members": [
+          {
+            "skill": "Python",
+            "count": 139
+          },
+          {
+            "skill": "Go",
+            "count": 87
+          },
+          {
+            "skill": "C/C++",
+            "count": 64
+          },
+          {
+            "skill": "Java",
+            "count": 53
+          },
+          {
+            "skill": "Kubernetes",
+            "count": 25
+          },
+          {
+            "skill": "渗透测试",
+            "count": 24
+          },
+          {
+            "skill": "零信任架构",
+            "count": 21
+          },
+          {
+            "skill": "Shell",
+            "count": 20
+          },
+          {
+            "skill": "Linux",
+            "count": 16
+          },
+          {
+            "skill": "Rust",
+            "count": 14
+          },
+          {
+            "skill": "应急响应",
+            "count": 13
+          },
+          {
+            "skill": "Hive",
+            "count": 11
+          },
+          {
+            "skill": "EDR",
+            "count": 9
+          },
+          {
+            "skill": "Flink实时计算",
+            "count": 9
+          },
+          {
+            "skill": "提示词注入防护",
+            "count": 8
+          },
+          {
+            "skill": "Docker",
+            "count": 8
+          },
+          {
+            "skill": "Nmap",
+            "count": 7
+          },
+          {
+            "skill": "UEBA",
+            "count": 7
+          },
+          {
+            "skill": "Wireshark",
+            "count": 7
+          },
+          {
+            "skill": "BurpSuite",
+            "count": 6
+          },
+          {
+            "skill": "eBPF",
+            "count": 6
+          },
+          {
+            "skill": "WAF",
+            "count": 6
+          },
+          {
+            "skill": "TCP/IP协议栈",
+            "count": 6
+          },
+          {
+            "skill": "BGP/OSPF路由协议",
+            "count": 6
+          },
+          {
+            "skill": "消息队列",
+            "count": 6
+          },
+          {
+            "skill": "HIDS/EDR",
+            "count": 5
+          },
+          {
+            "skill": "Kafka",
+            "count": 5
+          },
+          {
+            "skill": "SIEM/SOC",
+            "count": 5
+          },
+          {
+            "skill": "网络协议",
+            "count": 5
+          },
+          {
+            "skill": "NodeJS",
+            "count": 5
+          },
+          {
+            "skill": "Argo CD",
+            "count": 5
+          },
+          {
+            "skill": "红队测试",
+            "count": 4
+          },
+          {
+            "skill": "TypeScript",
+            "count": 4
+          },
+          {
+            "skill": "RAG检索增强",
+            "count": 4
+          },
+          {
+            "skill": "调试",
+            "count": 4
+          },
+          {
+            "skill": "Redis",
+            "count": 4
+          },
+          {
+            "skill": "供应链安全",
+            "count": 4
+          },
+          {
+            "skill": "SDLC",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "cluster_id": 2,
+        "cluster_label": "簇3: PyTorch/深度学习框架 / 漏洞挖掘 / 机器学习",
+        "total_mentions": 120,
+        "member_count": 6,
+        "members": [
+          {
+            "skill": "PyTorch/深度学习框架",
+            "count": 36
+          },
+          {
+            "skill": "漏洞挖掘",
+            "count": 32
+          },
+          {
+            "skill": "机器学习",
+            "count": 24
+          },
+          {
+            "skill": "深度学习",
+            "count": 17
+          },
+          {
+            "skill": "数据挖掘",
+            "count": 7
+          },
+          {
+            "skill": "漏洞利用",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "cluster_id": 6,
+        "cluster_label": "簇7: 数据防泄露(DLP) / 数据分析 / 数据安全",
+        "total_mentions": 116,
+        "member_count": 11,
+        "members": [
+          {
+            "skill": "数据防泄露(DLP)",
+            "count": 22
+          },
+          {
+            "skill": "数据分析",
+            "count": 17
+          },
+          {
+            "skill": "数据安全",
+            "count": 16
+          },
+          {
+            "skill": "Hadoop/Spark大数据",
+            "count": 13
+          },
+          {
+            "skill": "数据共享",
+            "count": 10
+          },
+          {
+            "skill": "数据加密与脱敏",
+            "count": 8
+          },
+          {
+            "skill": "数据加解密",
+            "count": 7
+          },
+          {
+            "skill": "日志分析",
+            "count": 7
+          },
+          {
+            "skill": "数据治理",
+            "count": 6
+          },
+          {
+            "skill": "数据分类分级",
+            "count": 5
+          },
+          {
+            "skill": "数据保护",
+            "count": 5
+          }
+        ]
+      },
+      {
+        "cluster_id": 1,
+        "cluster_label": "簇2: 代码审计 / 威胁建模 / 异常检测",
+        "total_mentions": 96,
+        "member_count": 11,
+        "members": [
+          {
+            "skill": "代码审计",
+            "count": 30
+          },
+          {
+            "skill": "威胁建模",
+            "count": 10
+          },
+          {
+            "skill": "异常检测",
+            "count": 9
+          },
+          {
+            "skill": "威胁情报",
+            "count": 8
+          },
+          {
+            "skill": "敏感数据识别",
+            "count": 7
+          },
+          {
+            "skill": "风险评估",
+            "count": 6
+          },
+          {
+            "skill": "风险识别",
+            "count": 6
+          },
+          {
+            "skill": "威胁检测",
+            "count": 5
+          },
+          {
+            "skill": "安全评估",
+            "count": 5
+          },
+          {
+            "skill": "安全评测",
+            "count": 5
+          },
+          {
+            "skill": "安全审计",
+            "count": 5
+          }
+        ]
+      },
+      {
+        "cluster_id": 4,
+        "cluster_label": "簇5: 逆向工程 / 内容风控 / 内容安全",
+        "total_mentions": 90,
+        "member_count": 12,
+        "members": [
+          {
+            "skill": "逆向工程",
+            "count": 21
+          },
+          {
+            "skill": "内容风控",
+            "count": 11
+          },
+          {
+            "skill": "内容安全",
+            "count": 9
+          },
+          {
+            "skill": "Web安全",
+            "count": 8
+          },
+          {
+            "skill": "云安全",
+            "count": 7
+          },
+          {
+            "skill": "应用安全",
+            "count": 6
+          },
+          {
+            "skill": "权限管控",
+            "count": 6
+          },
+          {
+            "skill": "风控与反作弊",
+            "count": 5
+          },
+          {
+            "skill": "安全攻防",
+            "count": 5
+          },
+          {
+            "skill": "安全运营",
+            "count": 4
+          },
+          {
+            "skill": "终端安全",
+            "count": 4
+          },
+          {
+            "skill": "系统安全",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "cluster_id": 3,
+        "cluster_label": "簇4: AI Agent安全 / AI安全 / LangChain/Agent框架",
+        "total_mentions": 51,
+        "member_count": 5,
+        "members": [
+          {
+            "skill": "AI Agent安全",
+            "count": 23
+          },
+          {
+            "skill": "AI安全",
+            "count": 9
+          },
+          {
+            "skill": "LangChain/Agent框架",
+            "count": 7
+          },
+          {
+            "skill": "AI Agent",
+            "count": 6
+          },
+          {
+            "skill": "Agent安全网关",
+            "count": 6
+          }
+        ]
+      },
+      {
+        "cluster_id": 5,
+        "cluster_label": "簇6: 大模型安全 / 模型训练 / 大模型(LLM)",
+        "total_mentions": 44,
+        "member_count": 4,
+        "members": [
+          {
+            "skill": "大模型安全",
+            "count": 31
+          },
+          {
+            "skill": "模型训练",
+            "count": 5
+          },
+          {
+            "skill": "大模型(LLM)",
+            "count": 4
+          },
+          {
+            "skill": "模型评估",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "cluster_id": 7,
+        "cluster_label": "簇8: SQL / 数据库 / SQL/数据库",
+        "total_mentions": 41,
+        "member_count": 3,
+        "members": [
+          {
+            "skill": "SQL",
+            "count": 31
+          },
+          {
+            "skill": "数据库",
+            "count": 6
+          },
+          {
+            "skill": "SQL/数据库",
+            "count": 4
+          }
+        ]
+      }
+    ],
+    "tsne_points": [
+      {
+        "skill": "Python",
+        "count": 139,
+        "cluster_id": 0,
+        "x": 14.7776,
+        "y": -11.1048
+      },
+      {
+        "skill": "Go",
+        "count": 87,
+        "cluster_id": 0,
+        "x": 17.02,
+        "y": -4.8149
+      },
+      {
+        "skill": "C/C++",
+        "count": 64,
+        "cluster_id": 0,
+        "x": 4.2379,
+        "y": 13.7034
+      },
+      {
+        "skill": "Java",
+        "count": 53,
+        "cluster_id": 0,
+        "x": 8.1435,
+        "y": 9.477
+      },
+      {
+        "skill": "PyTorch/深度学习框架",
+        "count": 36,
+        "cluster_id": 2,
+        "x": 13.6383,
+        "y": -13.5227
+      },
+      {
+        "skill": "漏洞挖掘",
+        "count": 32,
+        "cluster_id": 2,
+        "x": -14.2149,
+        "y": -10.7313
+      },
+      {
+        "skill": "大模型安全",
+        "count": 31,
+        "cluster_id": 5,
+        "x": -2.613,
+        "y": -24.1503
+      },
+      {
+        "skill": "SQL",
+        "count": 31,
+        "cluster_id": 7,
+        "x": -2.3768,
+        "y": 16.669
+      },
+      {
+        "skill": "代码审计",
+        "count": 30,
+        "cluster_id": 1,
+        "x": -0.3697,
+        "y": -6.4776
+      },
+      {
+        "skill": "Kubernetes",
+        "count": 25,
+        "cluster_id": 0,
+        "x": 15.916,
+        "y": 7.6125
+      },
+      {
+        "skill": "渗透测试",
+        "count": 24,
+        "cluster_id": 0,
+        "x": 1.8841,
+        "y": -10.753
+      },
+      {
+        "skill": "机器学习",
+        "count": 24,
+        "cluster_id": 2,
+        "x": 12.103,
+        "y": -16.549
+      },
+      {
+        "skill": "AI Agent安全",
+        "count": 23,
+        "cluster_id": 3,
+        "x": -16.1277,
+        "y": 10.484
+      },
+      {
+        "skill": "数据防泄露(DLP)",
+        "count": 22,
+        "cluster_id": 6,
+        "x": -7.2478,
+        "y": 0.2034
+      },
+      {
+        "skill": "逆向工程",
+        "count": 21,
+        "cluster_id": 4,
+        "x": -9.6707,
+        "y": -16.5379
+      },
+      {
+        "skill": "零信任架构",
+        "count": 21,
+        "cluster_id": 0,
+        "x": -10.1687,
+        "y": -19.2633
+      },
+      {
+        "skill": "Shell",
+        "count": 20,
+        "cluster_id": 0,
+        "x": -0.6545,
+        "y": 18.0801
+      },
+      {
+        "skill": "数据分析",
+        "count": 17,
+        "cluster_id": 6,
+        "x": -15.7284,
+        "y": -2.7064
+      },
+      {
+        "skill": "深度学习",
+        "count": 17,
+        "cluster_id": 2,
+        "x": 12.9591,
+        "y": -15.0112
+      },
+      {
+        "skill": "Linux",
+        "count": 16,
+        "cluster_id": 0,
+        "x": 1.0495,
+        "y": 10.1622
+      },
+      {
+        "skill": "数据安全",
+        "count": 16,
+        "cluster_id": 6,
+        "x": -7.6502,
+        "y": 4.2004
+      },
+      {
+        "skill": "Rust",
+        "count": 14,
+        "cluster_id": 0,
+        "x": 10.0669,
+        "y": -2.6632
+      },
+      {
+        "skill": "Hadoop/Spark大数据",
+        "count": 13,
+        "cluster_id": 6,
+        "x": -5.6995,
+        "y": -1.9006
+      },
+      {
+        "skill": "应急响应",
+        "count": 13,
+        "cluster_id": 0,
+        "x": -5.0504,
+        "y": -15.2456
+      },
+      {
+        "skill": "内容风控",
+        "count": 11,
+        "cluster_id": 4,
+        "x": 1.8303,
+        "y": 0.6693
+      },
+      {
+        "skill": "Hive",
+        "count": 11,
+        "cluster_id": 0,
+        "x": 16.9185,
+        "y": 0.0579
+      },
+      {
+        "skill": "数据共享",
+        "count": 10,
+        "cluster_id": 6,
+        "x": -10.7161,
+        "y": -0.0578
+      },
+      {
+        "skill": "威胁建模",
+        "count": 10,
+        "cluster_id": 1,
+        "x": 1.1839,
+        "y": -18.2981
+      },
+      {
+        "skill": "AI安全",
+        "count": 9,
+        "cluster_id": 3,
+        "x": -14.3198,
+        "y": 11.3795
+      },
+      {
+        "skill": "内容安全",
+        "count": 9,
+        "cluster_id": 4,
+        "x": 0.674,
+        "y": 2.3055
+      },
+      {
+        "skill": "EDR",
+        "count": 9,
+        "cluster_id": 0,
+        "x": 14.0817,
+        "y": 2.1206
+      },
+      {
+        "skill": "异常检测",
+        "count": 9,
+        "cluster_id": 1,
+        "x": -1.7483,
+        "y": -15.6729
+      },
+      {
+        "skill": "Flink实时计算",
+        "count": 9,
+        "cluster_id": 0,
+        "x": -5.4274,
+        "y": -4.0726
+      },
+      {
+        "skill": "提示词注入防护",
+        "count": 8,
+        "cluster_id": 0,
+        "x": 4.1527,
+        "y": -14.1034
+      },
+      {
+        "skill": "Docker",
+        "count": 8,
+        "cluster_id": 0,
+        "x": 9.6542,
+        "y": 2.7959
+      },
+      {
+        "skill": "Web安全",
+        "count": 8,
+        "cluster_id": 4,
+        "x": -1.3023,
+        "y": 6.0999
+      },
+      {
+        "skill": "威胁情报",
+        "count": 8,
+        "cluster_id": 1,
+        "x": 2.4995,
+        "y": -16.6538
+      },
+      {
+        "skill": "数据加密与脱敏",
+        "count": 8,
+        "cluster_id": 6,
+        "x": -10.8193,
+        "y": -4.9556
+      },
+      {
+        "skill": "Nmap",
+        "count": 7,
+        "cluster_id": 0,
+        "x": -2.096,
+        "y": -1.1675
+      },
+      {
+        "skill": "云安全",
+        "count": 7,
+        "cluster_id": 4,
+        "x": -2.9002,
+        "y": 7.6906
+      },
+      {
+        "skill": "UEBA",
+        "count": 7,
+        "cluster_id": 0,
+        "x": 10.8411,
+        "y": 10.7789
+      },
+      {
+        "skill": "数据挖掘",
+        "count": 7,
+        "cluster_id": 2,
+        "x": -14.3364,
+        "y": -8.7765
+      },
+      {
+        "skill": "LangChain/Agent框架",
+        "count": 7,
+        "cluster_id": 3,
+        "x": -18.5479,
+        "y": 7.6886
+      },
+      {
+        "skill": "Wireshark",
+        "count": 7,
+        "cluster_id": 0,
+        "x": 10.1396,
+        "y": 4.114
+      },
+      {
+        "skill": "敏感数据识别",
+        "count": 7,
+        "cluster_id": 1,
+        "x": -8.2561,
+        "y": -9.7281
+      },
+      {
+        "skill": "数据加解密",
+        "count": 7,
+        "cluster_id": 6,
+        "x": -11.7144,
+        "y": -3.8483
+      },
+      {
+        "skill": "日志分析",
+        "count": 7,
+        "cluster_id": 6,
+        "x": -16.8304,
+        "y": -3.542
+      },
+      {
+        "skill": "BurpSuite",
+        "count": 6,
+        "cluster_id": 0,
+        "x": 16.1292,
+        "y": 9.6919
+      },
+      {
+        "skill": "eBPF",
+        "count": 6,
+        "cluster_id": 0,
+        "x": 13.6611,
+        "y": 11.3234
+      },
+      {
+        "skill": "AI Agent",
+        "count": 6,
+        "cluster_id": 3,
+        "x": -17.0701,
+        "y": 11.4584
+      },
+      {
+        "skill": "WAF",
+        "count": 6,
+        "cluster_id": 0,
+        "x": 11.5451,
+        "y": 6.9258
+      },
+      {
+        "skill": "风险评估",
+        "count": 6,
+        "cluster_id": 1,
+        "x": -4.3059,
+        "y": -12.4323
+      },
+      {
+        "skill": "应用安全",
+        "count": 6,
+        "cluster_id": 4,
+        "x": -7.218,
+        "y": 7.8428
+      },
+      {
+        "skill": "TCP/IP协议栈",
+        "count": 6,
+        "cluster_id": 0,
+        "x": 11.1251,
+        "y": 15.8312
+      },
+      {
+        "skill": "BGP/OSPF路由协议",
+        "count": 6,
+        "cluster_id": 0,
+        "x": 13.2385,
+        "y": 13.9897
+      },
+      {
+        "skill": "风险识别",
+        "count": 6,
+        "cluster_id": 1,
+        "x": -6.5384,
+        "y": -11.2704
+      },
+      {
+        "skill": "Agent安全网关",
+        "count": 6,
+        "cluster_id": 3,
+        "x": -19.1281,
+        "y": 9.208
+      },
+      {
+        "skill": "权限管控",
+        "count": 6,
+        "cluster_id": 4,
+        "x": 3.9545,
+        "y": 0.0084
+      },
+      {
+        "skill": "消息队列",
+        "count": 6,
+        "cluster_id": 0,
+        "x": 6.3252,
+        "y": -10.4886
+      },
+      {
+        "skill": "数据库",
+        "count": 6,
+        "cluster_id": 7,
+        "x": -5.473,
+        "y": 17.7091
+      },
+      {
+        "skill": "数据治理",
+        "count": 6,
+        "cluster_id": 6,
+        "x": -10.9908,
+        "y": 3.3627
+      },
+      {
+        "skill": "数据分类分级",
+        "count": 5,
+        "cluster_id": 6,
+        "x": -14.3794,
+        "y": -0.1309
+      },
+      {
+        "skill": "HIDS/EDR",
+        "count": 5,
+        "cluster_id": 0,
+        "x": 14.5148,
+        "y": 0.8032
+      },
+      {
+        "skill": "威胁检测",
+        "count": 5,
+        "cluster_id": 1,
+        "x": 0.0415,
+        "y": -16.1241
+      },
+      {
+        "skill": "数据保护",
+        "count": 5,
+        "cluster_id": 6,
+        "x": -8.8612,
+        "y": 2.8494
+      },
+      {
+        "skill": "Kafka",
+        "count": 5,
+        "cluster_id": 0,
+        "x": 10.822,
+        "y": 8.2537
+      },
+      {
+        "skill": "风控与反作弊",
+        "count": 5,
+        "cluster_id": 4,
+        "x": 2.7625,
+        "y": -2.3476
+      },
+      {
+        "skill": "安全评估",
+        "count": 5,
+        "cluster_id": 1,
+        "x": -2.7894,
+        "y": -11.9568
+      },
+      {
+        "skill": "安全评测",
+        "count": 5,
+        "cluster_id": 1,
+        "x": -0.8307,
+        "y": -10.8348
+      },
+      {
+        "skill": "SIEM/SOC",
+        "count": 5,
+        "cluster_id": 0,
+        "x": 3.9638,
+        "y": 15.7175
+      },
+      {
+        "skill": "模型训练",
+        "count": 5,
+        "cluster_id": 5,
+        "x": -3.5764,
+        "y": -22.1184
+      },
+      {
+        "skill": "安全攻防",
+        "count": 5,
+        "cluster_id": 4,
+        "x": -4.2695,
+        "y": 4.3739
+      },
+      {
+        "skill": "网络协议",
+        "count": 5,
+        "cluster_id": 0,
+        "x": 13.0582,
+        "y": 15.9856
+      },
+      {
+        "skill": "安全审计",
+        "count": 5,
+        "cluster_id": 1,
+        "x": -0.5454,
+        "y": -7.7363
+      },
+      {
+        "skill": "NodeJS",
+        "count": 5,
+        "cluster_id": 0,
+        "x": 5.0107,
+        "y": 6.4194
+      },
+      {
+        "skill": "Argo CD",
+        "count": 5,
+        "cluster_id": 0,
+        "x": 15.3547,
+        "y": -4.935
+      },
+      {
+        "skill": "红队测试",
+        "count": 4,
+        "cluster_id": 0,
+        "x": 5.0087,
+        "y": -9.2412
+      },
+      {
+        "skill": "TypeScript",
+        "count": 4,
+        "cluster_id": 0,
+        "x": 4.7296,
+        "y": 5.0317
+      },
+      {
+        "skill": "RAG检索增强",
+        "count": 4,
+        "cluster_id": 0,
+        "x": 13.6324,
+        "y": -5.7953
+      },
+      {
+        "skill": "调试",
+        "count": 4,
+        "cluster_id": 0,
+        "x": 4.3283,
+        "y": -5.2626
+      },
+      {
+        "skill": "安全运营",
+        "count": 4,
+        "cluster_id": 4,
+        "x": -5.4287,
+        "y": 9.9833
+      },
+      {
+        "skill": "终端安全",
+        "count": 4,
+        "cluster_id": 4,
+        "x": -8.1164,
+        "y": 10.562
+      },
+      {
+        "skill": "大模型(LLM)",
+        "count": 4,
+        "cluster_id": 5,
+        "x": -1.26,
+        "y": -23.4414
+      },
+      {
+        "skill": "模型评估",
+        "count": 4,
+        "cluster_id": 5,
+        "x": -3.6515,
+        "y": -20.3693
+      },
+      {
+        "skill": "SQL/数据库",
+        "count": 4,
+        "cluster_id": 7,
+        "x": -3.7407,
+        "y": 17.2036
+      },
+      {
+        "skill": "Redis",
+        "count": 4,
+        "cluster_id": 0,
+        "x": 12.0941,
+        "y": -1.7776
+      },
+      {
+        "skill": "系统安全",
+        "count": 4,
+        "cluster_id": 4,
+        "x": -5.1456,
+        "y": 6.6252
+      },
+      {
+        "skill": "供应链安全",
+        "count": 4,
+        "cluster_id": 0,
+        "x": -2.7836,
+        "y": 13.4253
+      },
+      {
+        "skill": "漏洞利用",
+        "count": 4,
+        "cluster_id": 2,
+        "x": -14.048,
+        "y": -12.2009
+      },
+      {
+        "skill": "SDLC",
+        "count": 4,
+        "cluster_id": 0,
+        "x": 1.3892,
+        "y": 13.7359
+      }
+    ]
+  }
+}
